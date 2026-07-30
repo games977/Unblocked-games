@@ -1,0 +1,6 @@
+{
+  "name": "Unblocked Games",
+  "description": "An unblocked game portal with curated iframe games stored in JSON format, fullscreen player, categories, and custom game manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
